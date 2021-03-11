@@ -77,6 +77,7 @@ Er zijn dus heel veel features en onderdelen waar je als web designer rekening m
 ### 📰 Bronnen:
 https://cherry-communicatie.nl/blog/invloed-van-afbeeldingen-op-je-website/#:~:text=Afbeeldingen%20geven%20een%20website%20grotendeels,ruimte%20in%20beslag%20dan%20tekst
 
+---
 <br><br>
 ## 🔠 Custom Fonts uitschakelen
 Custom fonts zijn tegenwoordig niet meer weg te denken van websites. Ze zorgen voor een prettigere leeservaring, en zorgen voor meer sfeer op de website. Tegenwoordig zijn er duizenden soorten custom fonts die je kunt importeren vanuit bijvoorbeeld Google Fonts (https://fonts.google.com/), of FontSpace (https://www.fontspace.com). <br>Deze custom fonts zijn natuurlijk leuk voor de website, en kunnen als prettig worden ervaren door de gebruiker, maar het brengt ook de nodige problemen met zich mee.<br> Ik zal een paar van deze problemen verder toelichten.
@@ -97,7 +98,14 @@ Als eerste heb ik de custom fonts op de site van Annies geblokkeerd. Dit doe je 
 
 Het resultaat was zoals ik had verwacht; de font was naar een default-font omgezet, maar de website zelf bleef intact en overzichtelijk. Zie hieronder het resultaat:
 
--- IMAGES --
+- Custom fonts:
+
+![](https://imgur.com/vYdX7Wz.png)
+
+- Custom fonts uitgeschakeld:
+
+![](https://imgur.com/0KWyVaX.png)
+
 
 <br><br>
 ### 📡 Bandbreedte aanpassen
@@ -115,8 +123,17 @@ Met de bandbreedte "Fast 3G" laadt de volledige website van Annies met custom fo
 Custom fonts zorgen voor een vertraging ten opzichte van default fonts, maar het verschil is minimaal. Een gebruiker zal zich hier niet aan ergeren, en het zal de gebruiksvriendelijkheid niet verlagen. Dit hangt ook natuurlijk af van de custom fonts die de website gebruikt. Als een website een hele brute custom font gebruikt, zal het de laadtijd misschien wel aanpassen, wat uiteindelijk wel zorgt voor een mindere gebruiksvriendelijkheid.
 <br><br>
 ### 🌐 Andere browser
+Nu gaan we kijken hoe het met de laadtijden zit als ik een andere webbrowser gebruik. Ik gebruik Microsoft Edge.
 
-### 🔨 Wat valt er te fixen?
+De website doet er ongeveer 2 seconden over om volledig te laden, inclusief custom fonts. Zonder custom fonts doet de website er 1,5 seconden over. Dit allemaal op standaard bandbreedte
+
+Met een "Slow 3G" bandbreedte laadt de volledige website, inclusief custom fonts in 6 seconden. Zonder custom fonts is dit één seconde sneller, namelijk 5 seconden.
+
+Met een "Fast 3G" bandbreedte laadt de website in 3,3 seconden. Zonder custom fonts is dit 2,4 seconden, dus ruim een seconde sneller.
+
+Voor de rest is de layout, net zoals in Chrome, niet veranderd, en is de website nogsteeds goed overzichtelijk.
+
+
 ### 📰 Bronnen:
 https://www.wholegraindigital.com/blog/performant-web-fonts/
 
