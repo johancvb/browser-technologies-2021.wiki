@@ -82,9 +82,40 @@ https://cherry-communicatie.nl/blog/invloed-van-afbeeldingen-op-je-website/#:~:t
 Custom fonts zijn tegenwoordig niet meer weg te denken van websites. Ze zorgen voor een prettigere leeservaring, en zorgen voor meer sfeer op de website. Tegenwoordig zijn er duizenden soorten custom fonts die je kunt importeren vanuit bijvoorbeeld Google Fonts (https://fonts.google.com/), of FontSpace (https://www.fontspace.com). <br>Deze custom fonts zijn natuurlijk leuk voor de website, en kunnen als prettig worden ervaren door de gebruiker, maar het brengt ook de nodige problemen met zich mee.<br> Ik zal een paar van deze problemen verder toelichten.
 <br><br>
 ### 💢 Problemen
-Net zoals afbeeldingen, duurt het laden van een website langer omdat deze eerst de custom fonts moeten inladen.
+Net zoals afbeeldingen, duurt het laden van een website langer omdat deze eerst de custom fonts moeten inladen. Om het uitzetten van de custom fonts te testen, ga ik via element inspecteren de font-request in het network-tabblad blokkeren. Dit is (volgens mij) de enige manier om de custom fonts uit te zetten.
+Vervolgens ga ik de laadtijden onderzoeken, op een andere browser, en met verschillende soorten types internetsnelheden.
+
+Ik gebruik voor dit voorbeeld de website van restaurant Annies in Leiden (https://www.annies.nu/).
+<br><br>
+
+Als eerste heb ik de custom fonts op de site van Annies geblokkeerd. Dit doe je als volgt:
+<br><br>
+
+- Ctrl + Shift + I -> Network -> Font -> rechtermuisknop op custom font -> Block request URL
+
+<br>
+
+Het resultaat was zoals ik had verwacht; de font was naar een default-font omgezet, maar de website zelf bleef intact en overzichtelijk. Zie hieronder het resultaat:
+
+-- IMAGES --
+
+<br><br>
 ### 📡 Bandbreedte aanpassen
+Om de invloed op de laadtijd van custom fonts te onderzoeken, ga ik de verschillende soorten bandbreedtes (Slow 3G & Fast 3G) instellen, en de websites met en zonder custom fonts laden.
+<br><br>
+
+Met de standaard bandbreedte laadt de volledige website van Annies met custom fonts in 1 seconde. Zonder custom fonts laadt de website in 800 ms. Dit scheelt niet heel veel, maar er is wel een verschil qua laadtijd met custom fonts
+
+
+Met de bandbreedte "Slow 3G" laadt de volledige website van Annies met custom fonts in 4,5 seconden. De website laadt volledig in 4 seconden. Dit verschil is ook niet groot.
+
+
+Met de bandbreedte "Fast 3G" laadt de volledige website van Annies met custom fonts in 2,2 seconden. Zonder custom fonts laadt de website in 1,4 seconden. 
+<br><br>
+Custom fonts zorgen voor een vertraging ten opzichte van default fonts, maar het verschil is minimaal. Een gebruiker zal zich hier niet aan ergeren, en het zal de gebruiksvriendelijkheid niet verlagen. Dit hangt ook natuurlijk af van de custom fonts die de website gebruikt. Als een website een hele brute custom font gebruikt, zal het de laadtijd misschien wel aanpassen, wat uiteindelijk wel zorgt voor een mindere gebruiksvriendelijkheid.
+<br><br>
 ### 🌐 Andere browser
+
 ### 🔨 Wat valt er te fixen?
 ### 📰 Bronnen:
 https://www.wholegraindigital.com/blog/performant-web-fonts/
