@@ -33,10 +33,21 @@ Voor dit voorbeeld maak ik gebruik van de website van het Algemeen Dagblad (www.
 Afbeeldingen zijn, zoals eerder al verteld, een belangrijk onderdeel van een website. Ze zorgen voor een duidelijk overzicht, en meestal voor een goede sfeer op de website.
 Afbeeldingen kunnen ook een negatieve werking hebben op een website. Dit komt omdat websites er langer over doen om te laden, als deze afbeeldingen bevatten. Dit hangt natuurlijk ook af van de afmetingen, de kwaliteit, en het bestandstype van de afbeeldingen.
 
-Tijdens het laden van de website zie ik via het netwerk-tabblad van Google Chrome dat de website er ongeveer 3 seconden over doet om de afbeeldingen te laden. Als ik via de Web Developer extentie de afbeeldingen uitschakel, doet de website er ongeveer 1,3 seconden over om te laden. Dit is een verschil van ruim 1,5 seconden. <br><br>
+Zie hieronder de resulaten van de websites met en zonder afbeeldingen:
+
+- Met afbeeldingen:
+
+![](https://imgur.com/LSK3Y4q.png)
+
+- Zonder afbeeldingen:
+
+![](https://imgur.com/GOGTc37.png)
+
+
+ <br><br>
 
 ### 📡 Bandbreedte aanpassen
-<br>
+Tijdens het laden van de website zie ik via het netwerk-tabblad van Google Chrome dat de website er ongeveer 3 seconden over doet om de afbeeldingen te laden. Als ik via de Web Developer extentie de afbeeldingen uitschakel, doet de website er ongeveer 1,3 seconden over om te laden. Dit is een verschil van ruim 1,5 seconden.<br><br>
 Ik kan via het netwerk-tabblad ook de bandbreedte van de internet veranderen. Als ik de bandbreedte aanpas naar "Slow 3G", doet de website er 59 seconden over om de website met afbeeldingen volledig te laden. Zonder afbeeldingen doet de website er maar 7 seconden over. 
 <br><br>
 Als ik de bandbreedte aanpas naar "Fast 3G", doet de website er ongeveer 13 seconden over om volledige (inclusief afbeeldingen) te laden. Zonder afbeeldingen doet de website er ongeveer 3 seconden over. Dit verschil is ongeveer 10 seconden.
@@ -132,6 +143,7 @@ Met een "Slow 3G" bandbreedte laadt de volledige website, inclusief custom fonts
 Met een "Fast 3G" bandbreedte laadt de website in 3,3 seconden. Zonder custom fonts is dit 2,4 seconden, dus ruim een seconde sneller.
 
 Voor de rest is de layout, net zoals in Chrome, niet veranderd, en is de website nogsteeds goed overzichtelijk.
+<br><br>
 
 
 ### 📰 Bronnen:
